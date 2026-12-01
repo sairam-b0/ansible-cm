@@ -1,4 +1,4 @@
-![description](![alt text](image.png))
+(![alt text](image.png))
 ## Install Ansible
 ```
 sudo apt update
